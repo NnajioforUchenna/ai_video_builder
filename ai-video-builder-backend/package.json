@@ -1,0 +1,32 @@
+{
+  "name": "ai-video-builder-backend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "emulate": "npm run build && firebase emulators:start --only auth,functions,firestore,storage",
+    "deploy": "npm run build && firebase deploy --only functions,firestore,storage",
+    "dev": "npm run build && node scripts/dev-server.js",
+    "test:pipeline": "node scripts/test-pipeline.js"
+  },
+  "engines": {
+    "node": "20"
+  },
+  "main": "lib/index.js",
+  "dependencies": {
+    "@google-cloud/tasks": "^6.2.1",
+    "@remotion/cloudrun": "^4.0.440",
+    "@types/express": "^5.0.6",
+    "axios": "^1.8.4",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "firebase-admin": "^13.4.0",
+    "firebase-functions": "^6.4.0",
+    "openai": "^4.93.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.7.0"
+  }
+}

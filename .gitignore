@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Environment files (contain secrets)
+.env
+.env.local
+.env.*.local
+
+# Next.js
+.next/
+out/
+
+# Build output
+build/
+dist/
+lib/
+
+# Firebase
+.firebase/
+
+# Misc
+.DS_Store
+*.pem
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+
+# Credential / secret files
+*.json.key
+*creds*.json
+*credentials*.json
+*.temp-creds.json
+ai-video-builder-backend/scripts/.temp-creds.json
+
+# Debug / log files
+*.log
+firestore-debug.log
+ui-debug.log
+
+# Scripts with hardcoded secrets
+ai-video-builder-backend/scripts/manual-render.ts
+ai-video-builder-backend/scripts/test-pipeline.js
+ai-video-builder-backend/debug-auth.ts
+*.log
